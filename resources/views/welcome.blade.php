@@ -24,18 +24,18 @@ $pasos = [
 ];
 
 $calendario = [
-    "Enero" => ["info" => "Invierno. Riego mínimo, proteger del frío. Época de poda y revisión. Los árboles descansan y no crecen mucho.", "imagen" => "https://flaticon.com"],
-    "Febrero" => ["info" => "Invierno. Preparar la tierra para la siembra de primavera. Abonar y limpiar el terreno.", "imagen" => "https://flaticon.com"],
-    "Marzo" => ["info" => "Inicio de primavera. Buen momento para plantar si hay riego. Comienzan a brotar las hojas.", "imagen" => "https://flaticon.com"],
-    "Abril" => ["info" => "Primavera. Siembra con cuidado por el calor, riego frecuente. Hay que regar más que en lluvias.", "imagen" => "https://flaticon.com"],
-    "Mayo" => ["info" => "Inicio de lluvias. Excelente época para plantar. La naturaleza riega gratis y las raíces prenden bien.", "imagen" => "https://flaticon.com"],
-    "Junio" => ["info" => "Temporada de lluvias. Mejor época, supervivencia alta. Casi no hay que regar.", "imagen" => "https://flaticon.com"],
-    "Julio" => ["info" => "Lluvias. Crecimiento rápido, poco riego extra. Los árboles crecen mucho en esta época.", "imagen" => "https://flaticon.com"],
-    "Agosto" => ["info" => "Lluvias. Vigilar plagas por la humedad. Revisar hojas y tallos con frecuencia.", "imagen" => "https://flaticon.com"],
-    "Septiembre" => ["info" => "Fin de lluvias. Última buena oportunidad para plantar. Aprovechar antes de que seque.", "imagen" => "https://flaticon.com"],
-    "Octubre" => ["info" => "Otoño. Plantar solo con riego de apoyo. Las lluvias ya son escasas.", "imagen" => "https://flaticon.com"],
-    "Noviembre" => ["info" => "Otoño. Preparar el terreno para el próximo año. Limpiar y abonar la tierra.", "imagen" => "https://flaticon.com"],
-    "Diciembre" => ["info" => "Invierno. Descanso, proteger árboles jóvenes del frío. Cubrir con paja si hace mucho frío.", "imagen" => "https://flaticon.com"]
+    "Enero" => ["info" => "Invierno. Riego mínimo, proteger del frío. Época de poda y revisión. Los árboles descansan y no crecen mucho.", "imagen" => "enero.jpg"],
+    "Febrero" => ["info" => "Invierno. Preparar la tierra para la siembra de primavera. Abonar y limpiar el terreno.", "imagen" => "febrero.jpg"],
+    "Marzo" => ["info" => "Inicio de primavera. Buen momento para plantar si hay riego. Comienzan a brotar las hojas.", "imagen" => "marzo.jpg"],
+    "Abril" => ["info" => "Primavera. Siembra con cuidado por el calor, riego frecuente. Hay que regar más que en lluvias.", "imagen" => "abril.jpg"],
+    "Mayo" => ["info" => "Inicio de lluvias. Excelente época para plantar. La naturaleza riega gratis y las raíces prenden bien.", "imagen" => "mayo.jpg"],
+    "Junio" => ["info" => "Temporada de lluvias. Mejor época, supervivencia alta. Casi no hay que regar.", "imagen" => "junio.jpg"],
+    "Julio" => ["info" => "Lluvias. Crecimiento rápido, poco riego extra. Los árboles crecen mucho en esta época.", "imagen" => "julio.jpg"],
+    "Agosto" => ["info" => "Lluvias. Vigilar plagas por la humedad. Revisar hojas y tallos con frecuencia.", "imagen" => "agosto.jpg"],
+    "Septiembre" => ["info" => "Fin de lluvias. Última buena oportunidad para plantar. Aprovechar antes de que seque.", "imagen" => "septiembre.jpg"],
+    "Octubre" => ["info" => "Otoño. Plantar solo con riego de apoyo. Las lluvias ya son escasas.", "imagen" => "octubre.jpg"],
+    "Noviembre" => ["info" => "Otoño. Preparar el terreno para el próximo año. Limpiar y abonar la tierra.", "imagen" => "noviembre.jpg"],
+    "Diciembre" => ["info" => "Invierno. Descanso, proteger árboles jóvenes del frío. Cubrir con paja si hace mucho frío.", "imagen" => "diciembre.jpg"]
 ];
 
 $ayuda = [
